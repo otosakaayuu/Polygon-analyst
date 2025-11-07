@@ -1,0 +1,325 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygon PoS Key Metrics Overview Token
+
+    </title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Memuat font Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Konfigurasi kustom Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Palet warna gelap sesuai gambar
+                        'brand-dark': '#0f172a',    // Latar belakang utama (slate-900)
+                        'brand-light-dark': '#1e293b', // Latar belakang header/sidebar (slate-800)
+                        'brand-border': '#334155',  // Garis pemisah (slate-700)
+                        'text-main': '#f1f5f9',      // Teks putih (slate-100)
+                        'text-secondary': '#94a3b8', // Teks abu-abu (slate-400)
+                        'text-accent': '#c084fc',    // Teks ungu (purple-400) - mirip logo polygon
+                        'text-gain': '#22c55e',      // Teks hijau (green-500)
+                        'text-loss': '#ef4444',      // Teks merah (red-500)
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Sedikit CSS tambahan untuk body -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-text-main p-4 md:p-8">
+
+    <div class="container mx-auto max-w-7xl">
+        
+        <!-- Bagian Header -->
+        <header class="flex items-center mb-6">
+            <!-- SVG Logo Polygon Sederhana -->
+            <svg class="h-10 w-10 text-text-accent" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L4.5 6.5V15.5L12 20L19.5 15.5V6.5L12 2ZM12 4.33L17 7.5V14.5L12 17.67L7 14.5V7.5L12 4.33Z"/>
+            </svg>
+            <h1 class="text-2xl md:text-3xl font-bold text-white ml-4">
+                Polygon PoS Key Metrics Overview Token
+            </h1>
+        </header>
+
+        <!-- Wrapper untuk tabel agar bisa scroll di HP -->
+        <div class="overflow-x-auto rounded-lg shadow-lg">
+            
+            <!-- Tabel Metrik -->
+            <table class="w-full min-w-[1000px] text-left border-collapse">
+                
+                <!-- Kepala Tabel -->
+                <thead class="bg-brand-light-dark">
+                    <tr>
+                        <!-- Kolom Kategori (kosong di header) -->
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider w-32"></th>
+                        
+                        <!-- Kolom Metrik -->
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider w-56">Metric</th>
+                        
+                        <!-- Kolom Kuartal -->
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider text-right">Q3 2024</th>
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider text-right">Q4 2024</th>
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider text-right">Q1 2025</th>
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider text-right">Q2 2025</th>
+                        <th class="p-4 font-semibold text-sm text-text-secondary uppercase tracking-wider text-right">Q3 2025</th>
+                    </tr>
+                </thead>
+                
+                <!-- Badan Tabel -->
+                <tbody class="divide-y divide-brand-border">
+                    
+                    <!-- Grup: Financial -->
+                    <tr class="group">
+                        <td rowspan="3" class="p-4 align-top font-semibold text-text-accent bg-brand-light-dark border-r border-brand-border group-hover:bg-slate-700">
+                            Financial
+                        </td>
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Circulating Market Cap</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.93B</span>
+                            <span class="block text-sm text-gain">(47.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$3.78B</span>
+                            <span class="block text-sm text-gain">(29.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.74B</span>
+                            <span class="block text-sm text-gain">(54.0%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.70B</span>
+                            <span class="block text-sm text-loss">(2.6%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.36B</span>
+                            <span class="block text-sm text-gain">(39.2%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">POL Price</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.40</span>
+                            <span class="block text-sm text-gain">(29.0%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.45</span>
+                            <span class="block text-sm text-gain">(13.9%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.20</span>
+                            <span class="block text-sm text-loss">(55.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.19</span>
+                            <span class="block text-sm text-loss">(6.8%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.22</span>
+                            <span class="block text-sm text-gain">(19.1%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Fees</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.9M</span>
+                            <span class="block text-sm text-gain">(52.7%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.9M</span>
+                            <span class="block text-sm text-gain">(53.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.8M</span>
+                            <span class="block text-sm text-loss">(37.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$894.7K</span>
+                            <span class="block text-sm text-loss">(51.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$938.6K</span>
+                            <span class="block text-sm text-gain">(4.9%)</span>
+                        </td>
+                    </tr>
+
+                    <!-- Grup: Network -->
+                    <tr class="group">
+                        <td rowspan="3" class="p-4 align-top font-semibold text-text-accent bg-brand-light-dark border-r border-brand-border group-hover:bg-slate-700">
+                            Network
+                        </td>
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Avg Daily Transactions</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">3.2M</span>
+                            <span class="block text-sm text-loss">(22.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">3.1M</span>
+                            <span class="block text-sm text-loss">(2.3%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">3.4M</span>
+                            <span class="block text-sm text-gain">(8.0%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">3.1M</span>
+                            <span class="block text-sm text-loss">(6.8%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">3.8M</span>
+                            <span class="block text-sm text-gain">(20.2%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Avg Daily Active Addresses</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">863.0K</span>
+                            <span class="block text-sm text-loss">(28.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">522.8K</span>
+                            <span class="block text-sm text-loss">(39.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">546.0K</span>
+                            <span class="block text-sm text-gain">(4.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">523.8K</span>
+                            <span class="block text-sm text-loss">(4.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">591.7K</span>
+                            <span class="block text-sm text-gain">(13.0%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Avg Transaction Fee</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.0064</span>
+                            <span class="block text-sm text-gain">(40.5%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.0100</span>
+                            <span class="block text-sm text-gain">(56.7%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.0060</span>
+                            <span class="block text-sm text-loss">(40.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.0031</span>
+                            <span class="block text-sm text-loss">(47.4%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$0.0027</span>
+                            <span class="block text-sm text-loss">(12.8%)</span>
+                        </td>
+                    </tr>
+
+                    <!-- Grup: Ecosystem -->
+                    <tr class="group">
+                        <td rowspan="3" class="p-4 align-top font-semibold text-text-accent bg-brand-light-dark border-r border-brand-border group-hover:bg-slate-700">
+                            Ecosystem
+                        </td>
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">DeFi TVL</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$930.3M</span>
+                            <span class="block text-sm text-gain">(12.0%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$866.5M</span>
+                            <span class="block text-sm text-loss">(6.9%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$743.3M</span>
+                            <span class="block text-sm text-loss">(14.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.08B</span>
+                            <span class="block text-sm text-gain">(44.9%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.14B</span>
+                            <span class="block text-sm text-gain">(6.1%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Avg Daily DEX Volume</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$91.5M</span>
+                            <span class="block text-sm text-loss">(32.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$233.5M</span>
+                            <span class="block text-sm text-gain">(155.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$130.5M</span>
+                            <span class="block text-sm text-loss">(44.1%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$124.1M</span>
+                            <span class="block text-sm text-loss">(4.9%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$158.0M</span>
+                            <span class="block text-sm text-gain">(27.3%)</span>
+                        </td>
+                    </tr>
+                    <tr class="group">
+                        <td class="p-4 font-medium bg-brand-light-dark group-hover:bg-slate-700">Stablecoin Market Cap</td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.94B</span>
+                            <span class="block text-sm text-gain">(9.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$1.64B</span>
+                            <span class="block text-sm text-loss">(15.3%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.02B</span>
+                            <span class="block text-sm text-gain">(23.3%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.41B</span>
+                            <span class="block text-sm text-gain">(19.2%)</span>
+                        </td>
+                        <td class="p-4 text-right bg-brand-dark group-hover:bg-slate-800">
+                            <span class="font-semibold text-text-main">$2.94B</span>
+                            <span class="block text-sm text-gain">(22.0%)</span>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-xs text-text-secondary mt-4 space-y-1">
+            <p>Data as of: September 30, 2025</p>
+            <p>Source: Messari, Artemis, DefiLlama</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
